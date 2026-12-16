@@ -6,6 +6,12 @@ venv/
 env/
 .venv/
 
-# Кэш питона
+# Кэш питона и линтера
 __pycache__/
 *.pyc
+.ruff_cache/
+
+# Локальное расписание публикаций
+schedule.json
+*.tmp
+*.corrupt
